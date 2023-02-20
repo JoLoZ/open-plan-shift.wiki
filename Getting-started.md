@@ -51,4 +51,4 @@ Afterwards, you'll be redirected to the home page. Once there, click the `Edit k
 Key                          | Name        | Permissions
 -----------------------------|-------------|------------------
 *a safe and secure password* | *your name* | `admin,self,view`
-> ℹ️ You can find out about permissions on the [Permissions] page.
+> ℹ️ You can find out about permissions [here](Permissions).
